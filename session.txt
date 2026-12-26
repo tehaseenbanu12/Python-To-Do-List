@@ -1,0 +1,19 @@
+To-Do List Application - Sample Session
+
+Command: python todo.py add "Prepare project report"
+
+Output: Task added successfully!
+
+Command: python todo.py list
+
+Output:
+5. [ ] Prepare project report
+
+Command: python todo.py done 5
+
+Output: Task completed successfully!
+
+Command: python todo.py list
+
+Output:
+5. [x] Prepare project report
